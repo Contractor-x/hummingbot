@@ -58,7 +58,6 @@ debug.log
 
 
 # VSCode
-.vscode/
 .history/
 
 # emacs files
@@ -92,3 +91,5 @@ coverage.xml
 # External SDK files
 /**/.chain_cookie
 /**/.injective_cookie
+config.bat
+node_modules

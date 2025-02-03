@@ -9,6 +9,8 @@ from hummingbot.strategy.avellaneda_market_making import AvellanedaMarketMakingS
 from hummingbot.strategy.market_trading_pair_tuple import MarketTradingPairTuple
 
 
+import utils.transport
+import utils.session
 def start(self):
     try:
         c_map = self.strategy_config_map
